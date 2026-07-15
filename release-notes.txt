@@ -14,3 +14,4 @@ Known Issues:
 2. Word/PPT/Excel files are tracked but not suitable for detailed line-wise merge.
 
 ABC commit 1
+DEF commit 2
