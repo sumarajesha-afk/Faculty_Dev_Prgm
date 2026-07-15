@@ -20,4 +20,4 @@ Open Questions
 2. Should GitHub Actions be a full hands-on activity or instructor demo?
 3. Should Word/PPT/Excel files be used throughout, or only for selected tasks?
 4. Which experiments require text or CSV files for proper Git demonstration?
-
+SYLLABUS commit one
