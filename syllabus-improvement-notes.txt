@@ -22,3 +22,4 @@ Open Questions
 4. Which experiments require text or CSV files for proper Git demonstration?
 SYLLABUS commit one
 SYLLABUS commit two
+SYLLABUS commit three
